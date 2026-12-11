@@ -11,15 +11,29 @@
 [ORCID](https://orcid.org/0000-0002-5301-4102)
 
 ## 🌟 Biography
-Dr. Srichawla is an ABPN board-certified Neurologist and is the Chief Fellow Physician in the Department of Neurology & Neurosurgery at the David Geffen School of Medicine at UCLA. His research interests are deeply rooted in the neurological sciences. And is particularly specialized in:
 
-**Neurocritical Care:** Focusing on advanced treatments and interventions for critically ill neurological patients.
+Dr. Srichawla is an ABPN board-certified Neurologist and Neurocritical Care Fellow at UCLA. His clinical focus lies in the management of severe brain injuries, combining aggressive critical care interventions with high-fidelity multimodal neuromonitoring. Dr. Srichawla is passionate about moving beyond standard ICU care by integrating continuous EEG (cEEG), and targeted physiological data to optimize patient outcomes in real-time. His research interests focus on the advancement of continuous EEG and multimodal neuromonitoring to improve the diagnosis and management of acute brain injury.
 
-**Cerebral Hemodynamics:** Investigating the dynamics of blood flow in the brain and how it impacts neurological conditions.
+Dr. Srichawla bridges the gap between high-acuity clinical practice and emerging healthcare technologies. He was a prior NIH Clinical Research Fellow in AI & Machine Learning, focusing on the integration of predictive analytics in critical care. He has deep expertise in institutional protocol development, medical device procurement, and clinical workflow optimization.
 
-**Multimodal Neuromonitoring:** Utilizing multiple forms of neurological monitoring to provide a comprehensive understanding of a patient's neurophysiological state.
+Additionally, his role as a Senior Collaborator for the Global Burden of Disease (GBD) study provides him with a data-driven perspective on global neurological disease trends and pharmaceutical market impacts.  With 70+ peer-reviewed publications, he offers authoritative insights into the clinical utility of neuro-monitoring tools and neuro-therapeutic pipelines.
 
-**Data Science & Machine Learning in ICU:** Leveraging data science and machine learning techniques to advance our understanding of cerebral physiology. The aim is to employ these technologies to improve the clinical care of patients in the intensive care unit.
+
+Core Clinical & Procedural Competencies:              
+
+**Neuro-Resuscitation:** Multimodal waveform hemodynamics, and targeted temperature management.    
+
+**Invasive Neuromonitoring:** Intraparenchymal monitor (ICP/PbtO2, Raumedic, Licox, microdialysis) and external ventricular drain (EVD) placement & management     
+
+**EEG & cEEG Interpretation:** Advanced proficiency in continuous ICU-EEG monitoring; utilizing Quantitative EEG (QEEG) and power-spectrum trend analysis for seizure detection and ischemia monitoring 
+
+**Advanced Airway Management:** Endotracheal intubation (direct and video laryngoscopy), percutaneous dilatational tracheostomy.              
+
+**Vascular Access:** Ultrasound-guided central venous catheterization (IJ, Subclavian, Femoral), hemodialysis catheters, heat-exchange catheters (CoolGard), and arterial line placement.               
+
+**Evoked Potentials (EPs):** Diagnostic interpretation of visual (VEP), brainstem auditory (BAEP), and somatosensory (SSEP) pathways.
+
+**Neurosonology:** Point-of-Care Ultrasound (POCUS), Neuro-POCUS, and optic nerve sheath diameter (ONSD) measurement.
 
 ## 🎓 Education
 
