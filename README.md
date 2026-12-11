@@ -51,6 +51,13 @@ Core Clinical & Procedural Competencies:
 
 ### **Internship**, _Medicine_, University of Massachusetts Chan Medical School (2021-2022)
 
+
+## 🔬 Post-Doctoral Research Training
+
+### **Clinical Research Fellowship**, _Artificial Intelligence & Machine Learning_, National Institutes of Health (NIH) (2025-2026)
+- AIM-AHEAD Bridge2AI Clinical Care Research Program
+
+
 ## 🎓 Education
 
 ### **Doctor of Osteopathic Medicine (D.O.)**, _Medicine_, Touro College (2017-2021)
