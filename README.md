@@ -11,7 +11,7 @@
 [ORCID](https://orcid.org/0000-0002-5301-4102)
 
 ## 🌟 Biography
-Bahadar Srichawla is the Chief Fellow Physician in the Department of Neurology & Neurosurgery at the David Geffen School of Medicine at UCLA. His research interests are deeply rooted in the neurological sciences. And is particularly specialized in:
+Dr. Srichawla is an ABPN board-certified Neurologist and is the Chief Fellow Physician in the Department of Neurology & Neurosurgery at the David Geffen School of Medicine at UCLA. His research interests are deeply rooted in the neurological sciences. And is particularly specialized in:
 
 **Neurocritical Care:** Focusing on advanced treatments and interventions for critically ill neurological patients.
 
