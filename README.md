@@ -35,7 +35,7 @@ Core Clinical & Procedural Competencies:
 
 **Neurosonology:** Point-of-Care Ultrasound (POCUS), Neuro-POCUS, and optic nerve sheath diameter (ONSD) measurement.
 
-## 🎓 Education
+## 🎓 Post-Doctoral Clinical Training
 
 ### **Fellowship**, _Clinical Neurophysiology_, University of California, Los Angeles (UCLA) (2027-2028)
 
@@ -51,6 +51,7 @@ Core Clinical & Procedural Competencies:
 
 ### **Internship**, _Medicine_, University of Massachusetts Chan Medical School (2021-2022)
 
+## 🎓 Education
 
 ### **Doctor of Osteopathic Medicine (D.O.)**, _Medicine_, Touro College (2017-2021)
 - Omega Beta Iota (ΩβΙ) Honor Society
