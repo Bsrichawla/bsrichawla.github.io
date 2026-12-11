@@ -4,7 +4,7 @@
 ## 🔗 Links
 [Google Scholar](https://scholar.google.com/citations?user=OYueD80AAAAJ)    [ResearchGate](https://www.researchgate.net/profile/Bahadar-Srichawla)
 
-[PubMed](https://www.ncbi.nlm.nih.gov/myncbi/bahadar.srichawla.1/bibliography/public/?sortby=pubDate&sdirection=descending)  [Twitter](https://twitter.com/BSrichawlaDO)
+[PubMed](https://www.ncbi.nlm.nih.gov/myncbi/bahadar.srichawla.2/bibliography/public/)  [Twitter](https://twitter.com/BSrichawlaDO)
   
 [Linkedin](https://www.linkedin.com/in/bahadar/)  [Doximity](https://www.doximity.com/pub/bahadar-srichawla-do-6c4cf0da)
 
