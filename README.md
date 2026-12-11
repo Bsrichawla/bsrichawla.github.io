@@ -1,6 +1,5 @@
 # **Bahadar Srichawla D.O., M.S.**
 ## ABPN Board-Certified Neurologist
-## Physician-Scientist
 
 ## 🔗 Links
 [Google Scholar](https://scholar.google.com/citations?user=OYueD80AAAAJ)    [ResearchGate](https://www.researchgate.net/profile/Bahadar-Srichawla)
