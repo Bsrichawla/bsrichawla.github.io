@@ -3,23 +3,22 @@
 
 @import "{{ site.theme }}";
 
-/* Continuous numbering for Bibliography across subheadings */
-#bibliography ~ ol {
-  list-style: none;
-  padding-left: 2em;
-}
-
-body {
+.bib-section {
   counter-reset: bib-counter;
 }
 
-#bibliography ~ ol > li {
+.bib-section ol {
+  list-style: none;
+  padding-left: 2.2em;
+}
+
+.bib-section ol > li {
   counter-increment: bib-counter;
   position: relative;
   margin-bottom: 0.75em;
 }
 
-#bibliography ~ ol > li::before {
+.bib-section ol > li::before {
   content: counter(bib-counter) ". ";
   font-weight: bold;
   position: absolute;
