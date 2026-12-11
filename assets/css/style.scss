@@ -1,0 +1,29 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+/* Continuous numbering for Bibliography across subheadings */
+#bibliography ~ ol {
+  list-style: none;
+  padding-left: 2em;
+}
+
+body {
+  counter-reset: bib-counter;
+}
+
+#bibliography ~ ol > li {
+  counter-increment: bib-counter;
+  position: relative;
+  margin-bottom: 0.75em;
+}
+
+#bibliography ~ ol > li::before {
+  content: counter(bib-counter) ". ";
+  font-weight: bold;
+  position: absolute;
+  left: -2.4em;
+  width: 2em;
+  text-align: right;
+}
