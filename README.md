@@ -95,7 +95,7 @@ A subgroup analysis of 387 patients admitted to the ICU was conducted. Nearly ha
 This project focuses on the relationship between neuromyelitis optica spectrum disorder (NMOSD) and breast cancer. NMOSD is an autoimmune astrocytopathy marked by neuroinflammation and demyelination in the central nervous system, often mediated by aquaporin-4 immunoglobulin (AQP4-IgG). The meta-anlysis was completed using Python, and data visualization was completed using GraphPad Prism. Based on a systematic review and meta-analysis of 12 publications, we identified 19 cases, all in women, with an average age of 51.26 years. Neurological symptoms like speech abnormalities and myelopathy were commonly observed, and MRI scans often showed longitudinally extensive transverse myelitis involving the cervical spine. Our data reveals a complex temporal relationship between NMOSD and breast cancer diagnosis: 15.9% were diagnosed with both conditions within the same month, 26.1% had prior breast cancer diagnosis, and 42.1% were diagnosed with breast cancer following NMOSD. Given the broad time range for breast cancer diagnosis relative to NMOSD onset, our study suggests that older women newly diagnosed with NMOSD should undergo frequent breast cancer screening.
 ![NMOSD](assets/NMOSD.jpg)
 
-<div class="bib-section">
+
 
 ## 📚 Bibliography
 
@@ -183,7 +183,23 @@ This project focuses on the relationship between neuromyelitis optica spectrum d
 1. **Srichawla, B.S.**, Quast, J. <ins>Magnesium Deficiency: An Overlooked Key to the Puzzle of Posterior Reversible Encephalopathy Syndrome (PRES) and Reversible Cerebral Vasoconstriction Syndrome (RCVS)?</ins> _Journal of the Neurological Sciences_. 2023;453:120796. 10.1016/j.jns.2023.120796 PMID: [37708589](https://pubmed.ncbi.nlm.nih.gov/37708589/)
 1. **Srichawla, B.S.**, Khazeei, T., Găman, M.-A., Munoz-Valencia, A., Bonilla-Escobar, F.J. <ins>War on Ukraine: Impact on Ukrainian Medical Students</ins>. _Int J Med Stud_. 2022;10(1):15-17. 10.5195/ijms.2022.1468 PMID: [35433038](https://pubmed.ncbi.nlm.nih.gov/35433038/)
 
-</div>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  const headings = Array.from(document.querySelectorAll("h2"));
+  const bibHeading = headings.find(h => h.textContent.includes("Bibliography"));
+  if (!bibHeading) return;
+  let count = 1;
+  let el = bibHeading.nextElementSibling;
+  while (el) {
+    if (el.tagName === "OL") {
+      el.setAttribute("start", count);
+      count += el.children.length;
+    }
+    el = el.nextElementSibling;
+  }
+});
+</script>
+
 
 
 
