@@ -183,5 +183,8 @@ This project focuses on the relationship between neuromyelitis optica spectrum d
 1. **Srichawla, B.S.**, Quast, J. <ins>Magnesium Deficiency: An Overlooked Key to the Puzzle of Posterior Reversible Encephalopathy Syndrome (PRES) and Reversible Cerebral Vasoconstriction Syndrome (RCVS)?</ins> _Journal of the Neurological Sciences_. 2023;453:120796. 10.1016/j.jns.2023.120796 PMID: [37708589](https://pubmed.ncbi.nlm.nih.gov/37708589/)
 1. **Srichawla, B.S.**, Khazeei, T., Găman, M.-A., Munoz-Valencia, A., Bonilla-Escobar, F.J. <ins>War on Ukraine: Impact on Ukrainian Medical Students</ins>. _Int J Med Stud_. 2022;10(1):15-17. 10.5195/ijms.2022.1468 PMID: [35433038](https://pubmed.ncbi.nlm.nih.gov/35433038/)
 
+</div>
+
+
 
 
