@@ -19,8 +19,6 @@ Dr. Srichawla bridges the gap between high-acuity clinical practice and emerging
 Additionally, his role as a Senior Collaborator for the Global Burden of Disease (GBD) study provides him with a data-driven perspective on global neurological disease trends and pharmaceutical market impacts.  With 70+ peer-reviewed publications, he offers authoritative insights into the clinical utility of neuro-monitoring tools and neuro-therapeutic pipelines.
 
 
-Core Clinical & Procedural Competencies:              
-
 **Neuro-Resuscitation:** Multimodal waveform hemodynamics, and targeted temperature management.    
 
 **Invasive Neuromonitoring:** Intraparenchymal monitor (ICP/PbtO2, Raumedic, Licox, microdialysis) and external ventricular drain (EVD) placement & management     
