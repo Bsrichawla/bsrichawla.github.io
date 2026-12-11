@@ -76,6 +76,12 @@ Additionally, his role as a Senior Collaborator for the Global Burden of Disease
 ### **Bachelor of Science (B.S.)**, _Neuroscience_, Stony Brook University (2012-2016)
  - Dean's List 2015-2016
 
+## 💰 Research Grants
+
+### **AIM-AHEAD Bridge2AI for Clinical Care Program**, _National Institutes of Health (NIH)_ (2025-2026)
+- Role: Clinical Research Fellow / Awardee
+- Funding: $12,000
+- Project Title: _Machine Learning Approaches for Early Prediction of Ventilator-Associated Pneumonia Using EHR Data_
 
 
 ## 📈 Selected Projects
