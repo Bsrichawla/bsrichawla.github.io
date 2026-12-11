@@ -1,6 +1,5 @@
 # **Bahadar Srichawla D.O., M.S.**
 ## Physician-Scientist
-### Technical Skills: Python, RStudio, MATLAB
 
 ## 🔗 Links
 [Google Scholar](https://scholar.google.com/citations?user=OYueD80AAAAJ)    [ResearchGate](https://www.researchgate.net/profile/Bahadar-Srichawla)
@@ -12,7 +11,7 @@
 [ORCID](https://orcid.org/0000-0002-5301-4102)
 
 ## 🌟 Biography
-Bahadar Srichawla is a Chief Resident Physician in the Department of Neurology at the University of Massachusetts Chan Medical School. His research interests are deeply rooted in the neurological sciences. And is particularly specialized in:
+Bahadar Srichawla is the Chief Fellow Physician in the Department of Neurology & Neurosurgery at the David Geffen School of Medicine at UCLA. His research interests are deeply rooted in the neurological sciences. And is particularly specialized in:
 
 **Neurocritical Care:** Focusing on advanced treatments and interventions for critically ill neurological patients.
 
@@ -27,10 +26,11 @@ Bahadar Srichawla is a Chief Resident Physician in the Department of Neurology a
 ### **Fellowship**, _Clinical Neurophysiology_, University of California, Los Angeles (UCLA) (2027-2028)
 
 ### **Fellowship (Chief Fellow)**, _Neurocritical Care_, University of California, Los Angeles (UCLA) (2025-2027)
-
+- Star Research Award, Society of Critical Care Medicine (SCCM)
 
 ### **Residency (Chief Resident)**, _Neurology_, University of Massachusetts Chan Medical School (2022-2025)
-- Department of Neurology Research Award, 2023
+- Outstanding House Officer Award
+- Department of Neurology Research Award
 
 ### **Internship**, _Medicine_, University of Massachusetts Chan Medical School (2021-2022)
 
