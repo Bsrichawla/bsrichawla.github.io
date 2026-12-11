@@ -1,4 +1,4 @@
-title: Bahadar Srichawla 
+title: Bahadar Srichawla
 logo: assets/profile.png
 author: "Bahadar Srichawla"
 description: "David Geffen School of Medicine at UCLA"
@@ -6,7 +6,7 @@ email: bsrichawla@mednet.ucla.edu
 twitter_username: BSrichawlaDO
 github_username: Bsrichawla
 lang: "en"
-show_downloads: True
+show_downloads: true
 theme: jekyll-theme-minimal
 
 external:
