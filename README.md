@@ -38,6 +38,7 @@ Additionally, his role as a Senior Collaborator for the Global Burden of Disease
 ### **Fellowship**, _Clinical Neurophysiology_, University of California, Los Angeles (UCLA) (2027-2028)
 
 
+
 ### **Fellowship (Chief Fellow)**, _Neurocritical Care_, University of California, Los Angeles (UCLA) (2025-2027)
 - Star Research Award, Society of Critical Care Medicine (SCCM)
 
@@ -50,10 +51,12 @@ Additionally, his role as a Senior Collaborator for the Global Burden of Disease
 ### **Internship**, _Medicine_, University of Massachusetts Chan Medical School (2021-2022)
 
 
+
 ## 🔬 Post-Doctoral Research Training
 
 ### **Clinical Research Fellowship**, _Artificial Intelligence & Machine Learning_, National Institutes of Health (NIH) (2025-2026)
 - AIM-AHEAD Bridge2AI Clinical Care Research Program
+
 
 
 ## 🎓 Education
